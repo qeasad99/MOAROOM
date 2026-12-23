@@ -6,10 +6,6 @@ import CustomSwiper from "./CustomSwiper";
 
 import '../styles.css';
 
-
-
-
-
 function ProductAll() {
 
     const [category, setCategory] = useState("All");
