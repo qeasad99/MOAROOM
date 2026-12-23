@@ -58,7 +58,7 @@ function Detail() {
                         </li>
                     </ul>
                 </div>
-                <h3>세부 옵션 선택(필수)</h3>
+                <h3>세부 옵션 선택 <span>(필수)</span></h3>
                 {item.category === "Lighting" ? (
                     <DropdownButton id="dropdown-light" title="조명 옵션 선택" variant="warning">
                         <Dropdown.Item href="#/action-1">전구색</Dropdown.Item>

@@ -286,6 +286,18 @@ a {
         color: #F0D98A;
     }
 
+    .detail-info h3 {
+        font-size: 16px;
+        font-weight: 600;
+
+        margin: 25px 0 12px;
+    }
+
+    .detail-info h3 span {
+        font-size: 13px;
+        color: #b58b45;
+        font-weight: 400;
+    }
 
 
     /*footer*/
@@ -641,6 +653,19 @@ a {
         color: #F0D98A;
     }
 
+    .detail-info h3 {
+        font-size: 16px;
+        font-weight: 600;
+
+        margin: 25px 0 12px;
+    }
+
+    .detail-info h3 span {
+        font-size: 13px;
+        color: #b58b45;
+        font-weight: 400;
+    }
+
 
     /*footer*/
     footer {
@@ -867,6 +892,20 @@ a {
     .category button:hover {
         background: #F0D98A;
     }
+
+    .detail-info h3 {
+        font-size: 16px;
+        font-weight: 600;
+
+        margin: 25px 0 12px;
+    }
+
+    .detail-info h3 span {
+        font-size: 13px;
+        color: #b58b45;
+        font-weight: 400;
+    }
+
 
     /*상세페이지*/
     .detail {
