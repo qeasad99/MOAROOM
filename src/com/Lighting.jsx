@@ -5,9 +5,9 @@ import Card from "./Card";
 function Lighting() {
     const list = data.filter((item) => item.category === "Lighting");
     const images = [
-        { img: "/img/img16.avif", alt: "조명 상품 1" },
-        { img: "/img/img20.jpg", alt: "조명 상품 2" },
-        { img: "/img/img5.avif", alt: "조명 상품 3" }
+        { id: 16, img: "/img/img16.avif", alt: "조명 상품 1" },
+        { id: 20, img: "/img/img20.jpg", alt: "조명 상품 2" },
+        { id: 11, img: "/img/img5.avif", alt: "조명 상품 3" }
     ];
 
     return (

@@ -6,9 +6,9 @@ import Card from "./Card";
 function Kitchen() {
     const list = data.filter((item) => item.category === "Kitchen");
     const images = [
-        { img: "/img/img8.webp", alt: "키친 상품 1" },
-        { img: "/img/img6.avif", alt: "키친 상품 2" },
-        { img: "/img/img9.webp", alt: "키친 상품 3" }
+        { id: 3, img: "/img/img8.webp", alt: "키친 상품 1" },
+        { id: 5, img: "/img/img6.avif", alt: "키친 상품 2" },
+        { id: 6, img: "/img/img9.webp", alt: "키친 상품 3" }
     ];
 
     return (

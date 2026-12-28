@@ -19,5 +19,43 @@ const data = [
     { id: 18, category: "Lighting", img: "/img/img18.jpg", title: "클립 스탠드", content: "선반이나 책상에 집어 쓰는 조명", price: 19000, originalPrice: 23000 },
     { id: 19, category: "Lighting", img: "/img/img19.avif", title: "페이퍼 스탠드", content: "종이 갓으로 빛이 부드럽게 퍼지는 조명", price: 34000, originalPrice: 40000 },
     { id: 20, category: "Lighting", img: "/img/img20.jpg", title: "LED 캔들 2개 세트", content: "불꽃 걱정 없이 분위기를 내는 캔들 조명", price: 15000, originalPrice: 18000 },
+
+    {
+        id: 21,
+        category: "Kitchen",
+        img: "/img/img24.jpeg",
+        title: "모아룸 시그니처 머그컵",
+        content: "붉은 양 일러스트가 담긴 따뜻한 감성 머그컵",
+        price: 18000,
+        originalPrice: 22000
+    },
+    {
+        id: 22,
+        category: "Lighting",
+        img: "/img/img21.jpeg",
+        title: "로즈우드 무드 캔들",
+        content: "은은한 불빛으로 공간을 따뜻하게 채우는 향초",
+        price: 15000,
+        originalPrice: 18000
+    },
+    {
+        id: 23,
+        category: "Kitchen",
+        img: "/img/img22.jpeg",
+        title: "블룸 세라믹 화병",
+        content: "꽃 없이도 공간에 우아한 분위기를 더하는 감성 도자기 화병",
+        price: 22000,
+        originalPrice: 27000
+    },
+    {
+        id: 24,
+        category: "Lighting",
+        img: "/img/img23.jpeg",
+        title: "스위트 홈 오브제",
+        content: "아늑한 집 모양으로 공간에 포근함을 더하는 인테리어 소품",
+        price: 12000,
+        originalPrice: 15000
+    },
+
 ];
 export default data;

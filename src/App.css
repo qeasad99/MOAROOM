@@ -114,8 +114,9 @@ a {
     }
 
     .product-list li {
-        width: 90%;
-        margin-top: 100px;
+        width: calc((100% - 15px) / 2);
+        margin-top: 30px;
+
     }
 
     .product-list li h3 {
@@ -132,18 +133,18 @@ a {
     }
 
     .product-list li p:nth-of-type(1) {
-        font-size: 25px;
+        font-size: 15px;
         font-weight: bold;
-        margin-top: 30px;
+        margin-top: 15px;
     }
 
     .product-list li p:nth-of-type(2) {
-        font-size: 18px;
+        font-size: 12px;
 
     }
 
     .product-list li p:nth-of-type(3) {
-        font-size: 20px;
+        font-size: 14px;
         font-weight: bold;
         margin-top: 5px;
     }
@@ -187,6 +188,42 @@ a {
 
     .category button:hover {
         background: #F0D98A;
+    }
+
+    .bestmenu h2 {
+        margin-top: 40px;
+    }
+
+    .bestmenu h3 {
+        font-size: 18px;
+        text-align: center;
+        margin-top: 12px;
+    }
+
+    .wrap li {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .wrap li img {
+        object-position: center;
+        border-radius: 8px;
+    }
+
+    .wrap li p:nth-of-type(1) {
+        font-size: 15px;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    .wrap li p:nth-of-type(2) {
+        font-size: 12px;
+    }
+
+    .wrap li p:nth-of-type(3) {
+        font-size: 14px;
+        font-weight: bold;
+        margin-top: 5px;
     }
 
     /*상세페이지*/
@@ -298,6 +335,364 @@ a {
         color: #b58b45;
         font-weight: 400;
     }
+
+    .detail-info .original-price {
+        color: red;
+        text-decoration: line-through;
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .detail-info .sale-price {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    /* 옵션 영역 */
+    .wrap2 {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .price-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+        font-size: 12px;
+    }
+
+    .price-row strong {
+        margin-right: 3px;
+    }
+
+    .price-row del {
+        color: red;
+        margin-right: 3px;
+        font-size: 11px;
+    }
+
+    .price-row .rate {
+        font-size: 13px;
+    }
+
+    .price1 {
+        position: relative;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .number button {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .number strong {
+        font-size: 14px;
+    }
+
+    .total {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+
+    .reset {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 28px;
+        height: 28px;
+        border: 1px solid #D8D1C3;
+        border-radius: 5px;
+        background: #F0D98A;
+        color: #292A2C;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .reset:hover {
+        background: #292A2C;
+        color: #F0D98A;
+    }
+
+    .buy {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .buy_btn {
+        width: 100%;
+        background-color: #292A2C !important;
+        border: 1px solid #292A2C !important;
+        color: #fff !important;
+        font-size: 14px;
+    }
+
+    .buy_btn:hover {
+        background-color: #F0D98A !important;
+        border-color: #F0D98A !important;
+        color: #292A2C !important;
+    }
+
+    /* BEST 상품 */
+    .wrap {
+        width: 95%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .wrap .price-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+        font-size: 12px;
+    }
+
+    .wrap .price-row strong {
+        font-size: 13px;
+    }
+
+    .wrap .price-row del {
+        color: red;
+        font-size: 11px;
+    }
+
+    .wrap .price-row .rate {
+        font-size: 13px;
+    }
+
+    .wrap li {
+        width: calc((100% - 15px) / 2);
+    }
+
+    .wrap li img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+    }
+
+    .wrap li h3 {
+        font-size: 15px;
+    }
+
+    .wrap li p {
+        font-size: 12px;
+    }
+
+
+    /* 수량 및 가격 영역 */
+    .wrap2 {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+        padding: 12px;
+        background: #F3F0E8;
+        border: 1px solid #D8D1C3;
+        border-radius: 8px;
+        color: #292A2C;
+    }
+
+    /* 수량 옵션창 안의 글씨 */
+    .wrap2 p,
+    .wrap2 span,
+    .wrap2 strong,
+    .wrap2 label {
+        color: #292A2C;
+    }
+
+    .wrap2 button {
+        color: #292A2C;
+    }
+
+    .price1 {
+        position: relative;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .number button {
+        width: 35px;
+        height: 35px;
+        border: none;
+        border-radius: 50%;
+        background: #fff;
+        color: #292A2C;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .number button:hover {
+        background: #F0D98A;
+    }
+
+    .number span {
+        font-size: 15px;
+    }
+
+    .number strong {
+        font-size: 15px;
+    }
+
+    /* 메뉴 버튼 */
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu button {
+        width: 130px;
+        padding: 12px;
+        margin-top: 20px;
+        font-size: 13px;
+    }
+
+    .menu button:hover {
+        color: #F0D98A;
+        font-weight: bold;
+    }
+
+    .delivery svg,
+    .point svg {
+        margin-right: 8px;
+    }
+
+    /* 배너 */
+    .banner {
+        width: 100%;
+        height: 300px;
+        margin-top: 25px;
+        object-fit: cover;
+
+    }
+
+    .QAbg {
+        height: 600px;
+        background-image: url("/img/QA.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+
+    .QA {
+        color: #fff;
+        font-size: 60px;
+        font-weight: bold;
+        margin: 0;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .postbutton {
+        display: block;
+        margin: 30px auto 0;
+    }
+
+    .mb-3 {
+        width: 90%;
+        margin: 0px auto;
+    }
+
+    /* 제목 입력칸 */
+    .mb-3 input {
+        height: 60px;
+    }
+
+    /* 내용 입력칸 */
+    .mb-3 textarea {
+        height: 250px;
+    }
+
+    .form-label {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    .posts {
+        width: 90%;
+        margin: 0px auto;
+        color: #222;
+        background-color: #E8E3D8;
+        text-align: center;
+        border-radius: 20px;
+        padding-bottom: 50px;
+
+    }
+
+    .posts h2 {
+        padding: 30px 0px;
+        margin: 50px 0px;
+    }
+
+    .posts h3 {
+        margin-top: 20px;
+    }
+
+    .post-item {
+        width: 90%;
+        margin: 20px auto 30px;
+        padding: 25px 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        background-color: #D8D2C5;
+        border-radius: 8px;
+    }
+
+    .post-item h3:nth-child(1) {
+        flex: 1;
+        font-size: 14px;
+    }
+
+    .post-item h3:nth-child(2) {
+        flex: 3;
+        font-size: 14px;
+    }
+
+    .post-item h3:nth-child(3) {
+        flex: 2;
+        font-size: 14px;
+    }
+
+    .post-item button {
+        width: 80px;
+        padding: 10px;
+        font-weight: bold;
+        flex-shrink: 0;
+    }
+
+    .QAtitle {
+        margin-bottom: 50px;
+        margin-top: 50px;
+    }
+
 
 
     /*footer*/
@@ -529,6 +924,21 @@ a {
         font-size: 20px;
     }
 
+    /* 할인 전 가격 */
+    .detail-info .original-price {
+        color: red;
+        text-decoration: line-through;
+        font-size: 17px;
+        margin-bottom: 5px;
+    }
+
+    /* 할인 후 가격 */
+    .detail-info .sale-price {
+        font-size: 25px;
+        font-weight: 700;
+        margin-bottom: 12px;
+    }
+
     /*카테고리 버튼*/
     .category {
         display: flex;
@@ -555,6 +965,15 @@ a {
         background: #F0D98A;
     }
 
+    .delivery svg {
+        margin-right: 8px;
+    }
+
+    /*상세페이지*/
+    .point svg {
+        margin-right: 8px;
+    }
+
     /*상세페이지*/
     .detail {
         width: 95%;
@@ -562,17 +981,18 @@ a {
         gap: 25px;
         padding: 20px;
         display: flex;
-        align-items: center;
+        align-self: stretch;
         background-color: rgba(239, 232, 223, 0.1);
     }
 
     .detail img {
         width: 55%;
         height: auto;
-        aspect-ratio: 1 / 1;
+        aspect-ratio: auto;
         object-fit: cover;
         border-radius: 5px;
         flex-shrink: 0;
+        align-self: stretch;
     }
 
     .detail .detail-info {
@@ -665,6 +1085,323 @@ a {
         color: #b58b45;
         font-weight: 400;
     }
+
+    /* BEST 상품 제목 */
+    .bestmenu h2 {
+        margin-top: 40px;
+    }
+
+    .bestmenu h3 {
+        font-size: 24px;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    /* BEST 상품 목록 */
+    .wrap {
+        width: 95%;
+        margin: 0 auto;
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .wrap li {
+        width: calc((100% - 15px) / 2);
+        margin-top: 60px;
+    }
+
+    .wrap li img {
+        width: 100%;
+        height: 380px;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 10px;
+    }
+
+    .wrap li p:nth-of-type(1) {
+        font-size: 21px;
+        font-weight: bold;
+        margin-top: 20px;
+    }
+
+    .wrap li p:nth-of-type(2) {
+        font-size: 16px;
+    }
+
+    .wrap li p:nth-of-type(3) {
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 5px;
+    }
+
+    /* BEST 가격 */
+    .wrap .price-row strong {
+        margin-right: 8px;
+    }
+
+    .wrap .price-row del {
+        color: red;
+        margin-right: 8px;
+        font-size: 14px;
+    }
+
+    .wrap .price-row .rate {
+        font-size: 17px;
+    }
+
+    /* 수량 및 가격 영역 */
+    .wrap2 {
+        display: none;
+        width: 100%;
+        margin-top: 20px;
+        padding: 20px;
+        background-color: #F3F0E8;
+        border: 1px solid #D8D1C3;
+        border-radius: 5px;
+        color: #292A2C;
+    }
+
+    .wrap2.on {
+        display: block;
+    }
+
+    .price1 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        position: relative;
+
+    }
+
+    .reset {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 28px;
+        height: 28px;
+        border: 1px solid #D8D1C3;
+        border-radius: 5px;
+        background: #F0D98A;
+        color: #292A2C;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .reset:hover {
+        background: #292A2C;
+        color: #F0D98A;
+        border-color: #292A2C;
+    }
+
+    .option1 p {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .number button {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        border: none;
+
+        background: #fff;
+        color: #292A2C;
+        cursor: pointer;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+
+    .number button:hover {
+        background: #F0D98A;
+        border-color: #F0D98A;
+    }
+
+    .number span {
+        font-size: 18px;
+    }
+
+    .number strong {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .total {
+        text-align: right;
+        font-size: 16px;
+    }
+
+    .total strong {
+        font-size: 18px;
+    }
+
+    .reset {
+        align-self: flex-end;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    .buy {
+        width: 100%;
+    }
+
+    .buy_btn {
+        width: 100%;
+    }
+
+    .menu {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        min-height: 60px;
+
+    }
+
+    .menu button {
+        width: 150px;
+        display: inline-block;
+        visibility: visible;
+        opacity: 1;
+        padding: 15px;
+        margin-top: 30px;
+        border-radius: 30px;
+        font-size: 16px;
+
+    }
+
+    .menu button:hover {
+        color: #F0D98A;
+        font-weight: bold;
+    }
+
+    /* 배너 */
+    .banner {
+        width: 100%;
+        height: 450px;
+        margin-top: 40px;
+    }
+
+    .QAbg {
+        height: 600px;
+        background-image: url("/img/QA.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+
+    .QA {
+        color: #fff;
+        font-size: 80px;
+        font-weight: bold;
+        margin: 0;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .postbutton {
+        display: block;
+        margin: 30px auto 0;
+    }
+
+    .mb-3 {
+        width: 90%;
+        margin: 0px auto;
+    }
+
+    /* 제목 입력칸 */
+    .mb-3 input {
+        height: 60px;
+    }
+
+    /* 내용 입력칸 */
+    .mb-3 textarea {
+        height: 250px;
+    }
+
+    .form-label {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    .posts {
+        width: 90%;
+        margin: 0px auto;
+        color: #222;
+        background-color: #E8E3D8;
+        text-align: center;
+        border-radius: 20px;
+        padding-bottom: 50px;
+
+    }
+
+    .posts h2 {
+        padding: 30px 0px;
+        margin: 50px 0px;
+    }
+
+    .posts h3 {
+        margin-top: 20px;
+    }
+
+    .post-item {
+        width: 90%;
+        margin: 20px auto 30px;
+        padding: 25px 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        background-color: #D8D2C5;
+        border-radius: 8px;
+    }
+
+    .post-item h3:nth-child(1) {
+        flex: 1;
+        font-size: 14px;
+    }
+
+    .post-item h3:nth-child(2) {
+        flex: 3;
+        font-size: 14px;
+    }
+
+    .post-item h3:nth-child(3) {
+        flex: 2;
+        font-size: 14px;
+    }
+
+    .post-item button {
+        width: 100px;
+        padding: 10px;
+        font-weight: bold;
+        flex-shrink: 0;
+    }
+
+    .QAtitle {
+        margin-bottom: 50px;
+    }
+
 
 
     /*footer*/
@@ -814,13 +1551,13 @@ a {
         gap: 20px;
         flex-wrap: wrap;
         justify-content: center;
-        align-items: center;
+        align-items: flex-start;
         text-align: center;
     }
 
     .product-list li {
         width: calc((100% - 60px) / 4);
-        margin-top: 100px;
+        margin-top: 60px;
     }
 
     .product-list li h3 {
@@ -907,15 +1644,22 @@ a {
     }
 
 
+    .delivery svg {
+        margin-right: 8px;
+    }
+
     /*상세페이지*/
+    .point svg {
+        margin-right: 8px;
+    }
+
     .detail {
         width: 90%;
         margin: 100px auto;
         display: flex;
         gap: 40px;
         justify-content: space-between;
-        align-items: flex-start;
-
+        align-items: stretch;
         background-color: rgba(239, 232, 223, 0.1);
         padding: 40px;
 
@@ -926,11 +1670,11 @@ a {
         width: 65%;
         max-width: 1200px;
         height: auto;
-        aspect-ratio: 3 / 2;
-        /* 기존 1200:800 비율 */
+        aspect-ratio: auto;
         object-fit: cover;
         border-radius: 5px;
         flex-shrink: 0;
+        align-self: stretch;
     }
 
     .detail-info {
@@ -949,7 +1693,6 @@ a {
 
     .detail-info p:nth-of-type(1) {
         margin-bottom: 20px;
-
     }
 
     .detail-info p {
@@ -957,13 +1700,133 @@ a {
         font-weight: bold;
     }
 
+    .detail-info .original-price {
+        color: red;
+        text-decoration: line-through;
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+
+    .detail-info .sale-price {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
     .detail-info .more {
         font-size: 16px;
         font-weight: bold;
     }
 
+    /*초기화버튼*/
+    .price1 {
+        position: relative;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .reset {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 30px;
+        height: 30px;
+        border: 1px solid #D8D1C3;
+        border-radius: 5px;
+        background: #F0D98A;
+        color: #292A2C;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .reset:hover {
+        background: #292A2C;
+        color: #F0D98A;
+        border-color: #292A2C;
+    }
+
     .detail-info .more:hover {
         color: #F0D98A;
+    }
+
+    /*베스트상품*/
+    .bestmenu h2 {
+        margin-top: 50px;
+    }
+
+    .bestmenu h3 {
+        font-size: 30px;
+        text-align: center;
+        margin-top: 20px;
+
+    }
+
+    /*베스트상품 이미지*/
+    .wrap {
+        width: 90%;
+        margin: 0px auto;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .wrap li {
+        width: calc((100% - 60px) / 4);
+        margin-top: 100px;
+    }
+
+    .wrap li img {
+        width: 100%;
+        height: 550px;
+        display: block;
+        object-fit: cover;
+        object-position: center center;
+        border-radius: 10px;
+    }
+
+    .wrap li p:nth-of-type(1) {
+        font-size: 25px;
+        font-weight: bold;
+        margin-top: 30px;
+    }
+
+    .wrap li p:nth-of-type(2) {
+        font-size: 18px;
+    }
+
+    .wrap li p:nth-of-type(3) {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 5px;
+    }
+
+    /* 가격 */
+    .wrap .price-row strong {
+        margin-right: 10px;
+    }
+
+    .wrap .price-row del {
+        color: red;
+        margin-right: 10px;
+        font-size: 14px;
+    }
+
+    .wrap .price-row .rate {
+        font-size: 20px;
+    }
+
+
+
+    .banner {
+        width: 100%;
+        height: 700px;
+        margin-top: 50px;
     }
 
     /*배송정보*/
@@ -1009,6 +1872,221 @@ a {
     .detail .info .point {
         color: #F0D98A;
     }
+
+    /* 수량 및 가격 영역 */
+    .wrap2 {
+        display: none;
+        width: 100%;
+        margin-top: 20px;
+        padding: 20px;
+        background-color: #F3F0E8;
+        border: 1px solid #D8D1C3;
+        border-radius: 5px;
+        color: #292A2C;
+    }
+
+    .wrap2.on {
+        display: block;
+    }
+
+    .price1 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .option1 p {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .number button {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        border: none;
+
+        background: #fff;
+        color: #292A2C;
+        cursor: pointer;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+
+    .number button:hover {
+        background: #F0D98A;
+        border-color: #F0D98A;
+    }
+
+    .number span {
+        font-size: 18px;
+    }
+
+    .number strong {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .total {
+        text-align: right;
+        font-size: 16px;
+    }
+
+    .total strong {
+        font-size: 18px;
+    }
+
+    .reset {
+        align-self: flex-end;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    .buy {
+        width: 100%;
+    }
+
+    .buy_btn {
+        width: 100%;
+    }
+
+    .menu {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+
+        min-height: 60px;
+
+    }
+
+    .menu button {
+        width: 200px;
+        display: inline-block;
+        visibility: visible;
+        opacity: 1;
+        padding: 20px;
+        margin-top: 50px;
+        border-radius: 30px;
+        font-size: 18px;
+
+    }
+
+    .menu button:hover {
+        color: #F0D98A;
+        font-weight: bold;
+    }
+
+    .QAbg {
+        height: 600px;
+        background-image: url("/img/QA.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+
+    .QA {
+        color: #fff;
+        font-size: 80px;
+        font-weight: bold;
+        margin: 0;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .postbutton {
+        display: block;
+        margin: 30px auto 0;
+    }
+
+    .mb-3 {
+        width: 90%;
+        margin: 0px auto;
+    }
+
+    /* 제목 입력칸 */
+    .mb-3 input {
+        height: 60px;
+    }
+
+    /* 내용 입력칸 */
+    .mb-3 textarea {
+        height: 250px;
+    }
+
+    .form-label {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    .posts {
+        width: 90%;
+        margin: 0px auto;
+        color: #222;
+        background-color: #E8E3D8;
+        text-align: center;
+        border-radius: 20px;
+        padding-bottom: 50px;
+
+    }
+
+    .posts h2 {
+        padding: 30px 0px;
+        margin: 50px 0px;
+    }
+
+    .posts h3 {
+        margin-top: 20px;
+    }
+
+    .post-item {
+        width: 90%;
+        margin: 20px auto;
+        padding: 25px 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        background-color: #D8D2C5;
+        border-radius: 8px;
+    }
+
+    .post-item h3:nth-child(1) {
+        flex: 1;
+    }
+
+    .post-item h3:nth-child(2) {
+        flex: 3;
+    }
+
+    .post-item h3:nth-child(3) {
+        flex: 2;
+    }
+
+    .post-item button {
+        width: 150px;
+        padding: 10px;
+        font-weight: bold;
+        flex-shrink: 0;
+    }
+
+    .QAtitle {
+        margin-bottom: 50px;
+    }
+
 
     /*footer*/
     footer {

@@ -5,22 +5,32 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css'
 
 import { Container, Nav, Navbar } from 'react-bootstrap';
+
 import { Routes, Route, Link } from "react-router-dom"
 
-import ProductAll from './com/ProductAll';
+
 import Kitchen from './com/Kitchen';
 import Lighting from './com/Lighting';
+import Board from './com/Board';
 import Detail from './com/Detail';
+import List from './com/List';
 
-
-
-
-
-
+import Best from './com/Best';
+import ProductAll, { MainVisual } from './com/ProductAll';
+import { useState } from 'react';
 
 
 
 function App() {
+
+    const banner = ["/img/poster.png", "/img/poster2.png", "/img/poster3.png"];
+
+    const [randomBanner] = useState(() => {
+        const random = Math.floor(Math.random() * banner.length);
+        return banner[random];
+    });
+
+
 
 
     return (
@@ -34,18 +44,39 @@ function App() {
                     <Nav className="me-auto">
                         <Nav.Link as={Link} to="/Kitchen" >Kitchen</Nav.Link>
                         <Nav.Link as={Link} to="/Lighting">Lighting</Nav.Link>
+                        <Nav.Link as={Link} to="/Board">Q&A</Nav.Link>
                     </Nav>
                 </Container>
             </Navbar>
 
             <Routes>
-                <Route path="/" element={<ProductAll />}></Route >
-                <Route path="/Kitchen" element={<Kitchen />}></Route>
-                <Route path="/Lighting" element={<Lighting />}></Route>
+                <Route
+                    path="/"
+                    element={
+                        <>
+                            <MainVisual />
+                            <Best />
+                            <ProductAll />
+                        </>
+                    }
+                />
+
+                <Route path="/Kitchen" element={<Kitchen />} />
+                <Route path="/Lighting" element={<Lighting />} />
+                <Route
+                    path="/Board"
+                    element={
+                        <>
+                            <Board />
+                            <List />
+                        </>
+                    }
+                />
                 <Route path="/product/:id" element={<Detail />} />
 
             </Routes>
 
+            <img className="banner" src={randomBanner} alt="배너이미지"></img>
             <footer>
                 <ul className="maintxt">
                     <li>

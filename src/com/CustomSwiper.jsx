@@ -7,8 +7,10 @@ import 'swiper/css/pagination';
 import '../styles.css';
 
 import { Navigation, Pagination, Autoplay } from 'swiper/modules';
+import { useNavigate } from "react-router-dom";
 
 function CustomSwiper({ images }) {
+    const navigate = useNavigate();
     return (
         <Swiper
             spaceBetween={30}
@@ -24,7 +26,12 @@ function CustomSwiper({ images }) {
         >
             {images.map((item, index) => (
                 <SwiperSlide key={index}>
-                    <img src={item.img} alt={item.alt} />
+                    <img
+                        src={item.img}
+                        alt={item.alt}
+                        onClick={() => navigate(`/product/${item.id}`)}
+                        style={{ cursor: "pointer" }}
+                    />
                 </SwiperSlide>
             ))}
         </Swiper>
