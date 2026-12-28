@@ -167,21 +167,21 @@ a {
         display: flex;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 20px;
+        gap: 10px;
         margin: 16px 0 28px;
     }
 
     .category button {
         min-width: 90px;
-        padding: 20px 40px;
+        padding: 15px 30px;
         border: none;
         border-radius: 50px;
         background: #fff;
         color: #5a4a3b;
-        font-size: 18px;
+        font-size: 16px;
         cursor: pointer;
         font-weight: bold;
-        margin-top: 50px;
+        margin-top: 30px;
     }
 
     .category button:hover {
@@ -699,7 +699,7 @@ a {
 
     .post-item h3:nth-child(3) {
         flex: 2;
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .post-item button {
@@ -728,7 +728,7 @@ a {
     }
 
     .empty-board p {
-        font-size: 14px;
+        font-size: 16px;
     }
 
 
