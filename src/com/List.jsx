@@ -40,11 +40,18 @@ function List() {
         <>
             <div className="posts">
                 <h2>Community Posts</h2>
+                <div className="empty-board">
+                    <h3>안녕하세요, MOAROOM입니다 👋</h3>
+
+                    <p>
+                        상품에 대한 문의사항이나 의견을 자유롭게 남겨주세요.</p>
+                    <p>소중한 의견에 정성껏 답변드리겠습니다.</p>
+
+                </div>
 
                 {posts.map((post) => (
                     <div className="post-item" key={post.id}>
                         <h3>{post.title}</h3>
-
                         <h3>{post.content}</h3>
 
                         <h3>
