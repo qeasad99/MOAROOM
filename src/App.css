@@ -111,11 +111,20 @@ a {
         gap: 20px;
         align-items: center;
         text-align: center;
+
+    }
+
+    .product-list li .img-box {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 20px;
     }
 
     .product-list li {
         width: 90%;
         margin-top: 0;
+
+
     }
 
     .product-list li img {
@@ -124,6 +133,14 @@ a {
         display: block;
         object-fit: cover;
         border-radius: 20px;
+        filter: brightness(80%);
+        transform: scale(1);
+        transition: 1s;
+    }
+
+    .product-list li img:hover {
+        filter: brightness(100%);
+        transform: scale(1.1);
     }
 
     .product-list li h3 {
@@ -500,6 +517,12 @@ a {
         height: auto;
         aspect-ratio: 4 / 5;
         object-fit: cover;
+        filter: blur(2px);
+        transition: 1s;
+    }
+
+    .wrap li img:hover {
+        filter: blur(0);
     }
 
     .wrap li h3 {
@@ -913,6 +936,12 @@ a {
         text-align: center;
     }
 
+    .product-list li .img-box {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
     .product-list li {
         width: calc((100% - 20px) / 2);
         margin-top: 100px;
@@ -928,6 +957,14 @@ a {
         display: block;
         object-fit: cover;
         border-radius: 10px;
+        filter: contrast(70%);
+        transform: scale(1);
+        transition: 1s;
+    }
+
+    .product-list li img:hover {
+        filter: contrast(100%);
+        transform: scale(1.1);
     }
 
     .product-list li p:nth-of-type(1) {
@@ -1146,6 +1183,7 @@ a {
         text-align: center;
     }
 
+
     .wrap li {
         width: calc((100% - 15px) / 2);
         margin-top: 60px;
@@ -1158,6 +1196,12 @@ a {
         object-fit: cover;
         object-position: center;
         border-radius: 10px;
+        filter: blur(2px);
+        transition: 1s;
+    }
+
+    .wrap li img:hover {
+        filter: blur(0);
     }
 
     .wrap li p:nth-of-type(1) {
@@ -1614,10 +1658,17 @@ a {
     .product-list li {
         width: calc((100% - 60px) / 4);
         margin-top: 60px;
+
     }
 
     .product-list li h3 {
         margin-top: 30px;
+    }
+
+    .product-list li .img-box {
+        width: 100%;
+        overflow: hidden;
+        border-radius: 10px;
     }
 
     .product-list li img {
@@ -1626,6 +1677,12 @@ a {
         display: block;
         object-fit: cover;
         border-radius: 10px;
+        transform: scale(1);
+        transition: 1s;
+    }
+
+    .product-list li img:hover {
+        transform: scale(1.1);
     }
 
     .product-list li p:nth-of-type(1) {
@@ -1844,6 +1901,12 @@ a {
         object-fit: cover;
         object-position: center center;
         border-radius: 10px;
+        filter: blur(2px);
+        transition: 1s;
+    }
+
+    .wrap li img:hover {
+        filter: blur(0);
     }
 
     .wrap li p:nth-of-type(1) {

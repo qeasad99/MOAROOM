@@ -12,7 +12,9 @@ function Card({ item }) {
         <li>
             <Link to={`/product/${item.id}`} className="card-link">
 
-                <img src={item.img} alt={item.title} />
+                <div className="img-box">
+                    <img src={item.img} alt={item.title} />
+                </div>
                 <p>{item.title}</p>
                 <p>{item.content}</p>
                 <p className="price-row">
