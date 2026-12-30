@@ -1,6 +1,7 @@
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSquareInstagram, faYoutube, faFacebookF } from '@fortawesome/free-brands-svg-icons';
+import { faRobot } from '@fortawesome/free-solid-svg-icons';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css'
 
@@ -14,6 +15,7 @@ import Lighting from './com/Lighting';
 import Board from './com/Board';
 import Detail from './com/Detail';
 import List from './com/List';
+import Chatbot from './com/Chatbot';
 
 import Best from './com/Best';
 import ProductAll, { MainVisual } from './com/ProductAll';
@@ -29,6 +31,9 @@ function App() {
         const random = Math.floor(Math.random() * banner.length);
         return banner[random];
     });
+
+    const [chat, setChat] = useState(false);
+
 
 
 
@@ -75,6 +80,17 @@ function App() {
                 <Route path="/product/:id" element={<Detail />} />
 
             </Routes>
+            <div className="chat-wrap">
+                {chat && <Chatbot setChat={setChat} />}
+
+                <button
+                    onClick={() => setChat(!chat)}
+                    className="chat-btn"
+                >
+                    <FontAwesomeIcon icon={faRobot} />
+                </button>
+            </div>
+
 
             <img className="banner" src={randomBanner} alt="배너이미지"></img>
             <footer>
